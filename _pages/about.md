@@ -23,6 +23,12 @@ My research interest includes isogeny-based and pairing-based cryptography. My g
 <a href='https://scholar.google.com/citations?user=0ekztlQAAAAJ'><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat"></a>
 
 # 📝 Publications 
+[13. SQIsignTriangle: Isogeny-based Signatures via Modular Degree Challenges. ](https://eprint.iacr.org/2026/3293) 2026.
+Bin Wang, Wei Yu, Tingyu Xing, Wenbiao Chen, **Kaizhan Lin**, Yi-Fu Lai, Jiaxuan Qu, XiuYu Qiu, Song Tian, Kunpeng Wang
+
+[12. FastPOKÉ-4D: Efficient and Secure Public-Key Encryption via Four-Dimensional Isogenies. ](https://eprint.iacr.org/2026/3344) **PKC**, 2027.
+Jianming Lin, **Kaizhan Lin**, Saiyu Wang, Chang-An Zhao, Yuhao Zheng
+
 [11. Efficient and Parallel Implementation of Isogeny-based Deterministic Group Actions. ](https://doi.org/10.46586/tches.v2026.i3.541-565) **TCHES**, 2026.
 Weize Wang, Yi-Fu Lai, **Kaizhan Lin**, Yunlei Zhao
 
